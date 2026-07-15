@@ -33,7 +33,7 @@ qu'une erreur côté backend ne fasse planter l'interface Streamlit.
 import pandas as pd
 import streamlit as st
 
-from api_client import APIClient
+from dashboard.api_client import APIClient
 
 
 # =============================================================================
