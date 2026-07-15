@@ -1,0 +1,138 @@
+site_name: Manuel de soutenance RL
+site_description: >
+  Documentation technique du projet de Reinforcement Learning comparant
+  DQN et PPO sur l'environnement LunarLander-v3.
+site_author: Stéphane
+site_url: ""
+
+repo_name: Projet Reinforcement Learning
+repo_url: ""
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: fr
+
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - content.code.copy
+    - content.code.annotate
+    - search.suggest
+    - search.highlight
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Passer au thème sombre
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: Passer au thème clair
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  icon:
+    logo: material/rocket-launch
+    repo: fontawesome/brands/github
+
+nav:
+  - Accueil: index.md
+
+  - Fondements:
+      - Présentation du projet: 01_presentation.md
+      - Environnement LunarLander: 02_lunarlander.md
+      - Reinforcement Learning: 03_reinforcement_learning.md
+      - Processus de décision de Markov: 04_markov_decision_process.md
+
+  - Choix techniques:
+      - Stable Baselines3: 05_stable_baselines3.md
+      - Familles d'algorithmes: 06_familles_algorithmes.md
+
+  - Algorithmes:
+      - Deep Q-Network: 07_dqn_1.md
+      - Deep Q-Network (suite): 08_dqn_2.md
+      - Proximal Policy Optimization: 09_ppo.md
+      - Hyperparamètres: 10_hyperparametres.md
+
+  - Résultats:
+      - Analyse des résultats: 11_analyse_resultats.md
+
+  - Application:
+      - Architecture de l'application: 12_architecture_application.md
+      - Architecture du projet: 13_architecture_projet.md
+
+  - Conclusion:
+      - Limites et améliorations: 14_limites_ameliorations.md
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+
+  - pymdownx.details
+
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      title: Sommaire
+
+extra:
+  social: []
+
+  generator: false
+
+  status:
+    new: Nouveau
+    deprecated: Obsolète
+
+copyright: >
+  Documentation du projet Reinforcement Learning —
+  comparaison de DQN et PPO sur LunarLander-v3.
+
+extra_javascript:
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
