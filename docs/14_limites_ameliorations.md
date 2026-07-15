@@ -214,9 +214,6 @@ Il est donc possible qu’une configuration encore meilleure existe.
 
 ## Amélioration possible
 
-Une recherche automatique pourrait être mise en place avec :
-
-- Optuna ;
 - Grid Search ;
 - Random Search ;
 - Bayesian Optimization.

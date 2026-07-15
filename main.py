@@ -30,6 +30,7 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
+from fastapi.responses import RedirectResponse
 
 from api.routes_prediction import router as prediction_router
 from api.routes_simulation import router as simulation_router
@@ -59,7 +60,22 @@ app = FastAPI(
     version=API_VERSION
 )
 
+# =============================================================================
+# Route d'accueil
+# =============================================================================
 
+@app.get(
+    "/",
+    include_in_schema=False,
+)
+async def root():
+    """
+    Redirige automatiquement vers la documentation Swagger.
+    """
+    return RedirectResponse(
+        url="/docs"
+    )
+    
 # =============================================================================
 # Déclaration des fichiers statiques
 # =============================================================================

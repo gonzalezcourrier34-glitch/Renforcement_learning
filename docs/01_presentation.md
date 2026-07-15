@@ -1,4 +1,4 @@
-# Manuel de Soutenance
+# Manuel
 ## Projet Reinforcement Learning
 ### Comparaison des algorithmes DQN et PPO sur LunarLander-v3
 
